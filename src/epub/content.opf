@@ -31,12 +31,12 @@
 		<dc:title id="title">Children’s Stories</dc:title>
 		<meta property="file-as" refines="#title">Children’s Stories</meta>
 		<dc:subject id="subject-1">Fairy tales</dc:subject>
-		<dc:subject id="subject-2">Children's stories, English</dc:subject>
-		<dc:subject id="subject-3">Short stories, English</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85046925</meta>
+		<dc:subject id="subject-2">Children's stories, English</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85023798</meta>
+		<dc:subject id="subject-3">Short stories, English</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85121854</meta>
 		<meta property="schema:genre">Children’s</meta>
